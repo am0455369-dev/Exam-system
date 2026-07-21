@@ -1,20 +1,31 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>نظام الامتحانات</title>
+  <title>نظام الامتحانات</title>
 </head>
+<body style="font-family: sans-serif; background-color: #f4f6f9; padding: 20px; direction: rtl;">
 
-<body>
+  <!-- شريط التنقل العلوي -->
+  <header style="background-color: #2c3e50; color: white; padding: 20px; border-radius: 12px; text-align: center; margin-bottom: 30px;">
+    <h2 style="margin: 0 0 15px 0;">🪪 نظام حضور الامتحانات</h2>
+    
+    <nav style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+      <a href="index.html" style="background-color: #3498db; color: white; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-weight: bold;">تسجيل الحضور</a>
+      <a href="leader.html" style="background-color: transparent; color: white; text-decoration: none; padding: 8px 16px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.4);">ليدر الدفعة</a>
+      <a href="admin.html" style="background-color: transparent; color: white; text-decoration: none; padding: 8px 16px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.4);">مدير النظام</a>
+    </nav>
+  </header>
 
-<h1>تسجيل حضور الامتحان</h1>
+  <!-- محتوى الصفحة -->
+  <div style="background: white; padding: 20px; border-radius: 10px; max-width: 400px; margin: 0 auto; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+    <h2>تسجيل حضور الامتحان</h2>
 
-<input type="text" placeholder="اسم الطالب">
-<br><br>
-
-<input type="text" placeholder="الرقم الجامعي">
-<br><br>
-
-<button>تسجيل الحضور</button>
+    <input type="text" placeholder="اسم الطالب" style="width: 100%; padding: 10px; margin-bottom: 10px; box-sizing: border-box;">
+    
+    <input type="text" placeholder="الرقم الجامعي" style="width: 100%; padding: 10px; margin-bottom: 15px; box-sizing: border-box;">
+    
+    <button style="width: 100%; padding: 10px; background-color: #27ae60; color: white; border: none; border-radius: 5px; font-weight: bold; cursor: pointer;">تسجيل الحضور</button>
+  </div>
 
 </body>
 </html>
